@@ -8,7 +8,7 @@
 
 | Yol | Ne |
 | --- | --- |
-| `index.html` | **Güncel prototip (8 Aralık 2026).** 69 uygulama, resmî logolar gömülü, 8 kategori, renkli İstanbul motifli kategori ikonları, Sık kullandıklarım (en çok açılan 8 uygulama, yana kaydırmalı, kendiliğinden sıralanır), A–Z listeler, Keşfet'te etkinlik afişleri. Tek dosya, internet olmadan da açılır |
+| `index.html` | **Güncel prototip (8 Aralık 2026).** 69 uygulama, resmî logolar gömülü, 8 kategori, renkli İstanbul motifli kategori ikonları, Sık kullandıklarım (en çok açılan 8 uygulama, yana kaydırmalı, kendiliğinden sıralanır; yeni kullanıcı "Çok kullanılanlar" ile başlar, masaüstünde fare tekerleğiyle kayar), A–Z listeler, Keşfet'te etkinlik afişleri. Tek dosya, internet olmadan da açılır |
 | `sunum/demo-day-sunumu.html` | **Insider One Design Camp Demo Day sunumu (31 Ekim 2026).** 27 slayt (22. slayt jüri geri bildiriminden sonra, 8 Aralık'ta eklendi), görseller ve video gömülü; `E` tuşu düzenleme modunu açar |
 | `sunum/yeni-ozellikler-reels.mp4` | Yeni özellikler videosu: 1080×1920, 19,9 sn. Prototipten kaydedildi; sentez müzik |
 | `logo/` | Outsiders takım logosu: `kit/` (SVG, PNG, web ikonları, kullanım sayfası) ve seçim aşamasındaki üç yön |
