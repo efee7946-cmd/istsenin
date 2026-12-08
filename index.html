@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}:root{--ci-n:#1B2440;--ci-n2:#2E3A5E}[data-theme="dark"]{--ci-n:#DCE3F5;--ci-n2:#AEB9D6}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--ci-n:#DCE3F5;--ci-n2:#AEB9D6}}.cats .is-catcard--tile{justify-content:flex-start;padding-top:14px;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--cc-fg) 35%,var(--cc-bg))}.cats .is-catcard--tile:is(:hover,.is-hover,:focus-visible){background:var(--cc-fg);filter:none}.cats .is-catcard--tile:is(:hover,.is-hover,:focus-visible) .is-catcard__name{color:var(--surface-default)}.cats .is-catcard--tile .is-catcard__name{min-height:2.4em;display:flex;align-items:flex-start}.favdot{position:absolute;top:-6px;right:6px;color:var(--action-primary);display:flex;filter:drop-shadow(0 0 1.5px var(--surface-default)) drop-shadow(0 0 1px var(--surface-default))}.cati{display:block;flex-shrink:0}.cati svg{width:100%;height:100%;display:block}.is-catcard__tile.cati-wrap{background:transparent;box-shadow:none}
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}:root{--ci-n:#1B2440;--ci-n2:#2E3A5E}[data-theme="dark"]{--ci-n:#DCE3F5;--ci-n2:#AEB9D6}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--ci-n:#DCE3F5;--ci-n2:#AEB9D6}}.cats .is-catcard--tile{justify-content:flex-start;padding-top:14px;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--cc-fg) 35%,var(--cc-bg))}.cats .is-catcard--tile:is(:hover,.is-hover,:focus-visible){background:var(--cc-fg);filter:none}.cats .is-catcard--tile:is(:hover,.is-hover,:focus-visible) .is-catcard__name{color:var(--surface-default)}.cats .is-catcard--tile .is-catcard__name{min-height:2.4em;display:flex;align-items:flex-start}.cati{display:block;flex-shrink:0}.cati svg{width:100%;height:100%;display:block}.is-catcard__tile.cati-wrap{background:transparent;box-shadow:none}
 </style></head><body>
 <title>İstanbul Senin Prototipi</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,13 +39,19 @@ button.is-search__box{background:var(--surface-default)}
 .st{display:flex;align-items:center;justify-content:space-between;margin-top:var(--space-1)}
 .st h2{margin:0;font:var(--type-title-md-weight) var(--type-title-md-size)/var(--type-title-md-line) var(--font-family);letter-spacing:var(--type-title-md-tracking)}
 .st .is-button--tertiary{height:36px;padding:0 var(--space-2);margin-right:calc(var(--space-2) * -1)}
-.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
 .cell{background:none;border:0;padding:4px 0;display:flex;flex-direction:column;align-items:center;gap:var(--space-2);text-align:center;font:700 13px/1.25 var(--font-family);color:var(--text-primary);position:relative;border-radius:var(--radius-lg);transition:transform var(--motion-fast)}
 .cell:active,.cell.pressed{transform:scale(.96)}
 .tile{display:flex;align-items:center;justify-content:center;flex-shrink:0;border-radius:var(--radius-lg)}
 .ltile{display:flex;flex-shrink:0;overflow:hidden;border-radius:var(--radius-lg);background:#fff;box-shadow:0 0 0 1px var(--border-default)}
 .ltile img{width:100%;height:100%;object-fit:cover;display:block}
-.addslot{background:var(--surface-default);box-shadow:inset 0 0 0 1.5px var(--border-strong);color:var(--text-secondary)}
+/* Sık kullandıklarım: kullanım sayısına göre sıralı, yana kayan tek satır; yarım görünen 5. hücre kaydırılabildiğini belli eder */
+.freq{display:flex;gap:var(--space-1);overflow-x:auto;margin:0 calc(var(--space-5) * -1);padding:0 var(--space-5) 2px;scroll-padding-inline:var(--space-5);scroll-snap-type:x proximity;scrollbar-width:none;list-style:none}
+.freq::-webkit-scrollbar{display:none}
+.freq li{flex:0 0 76px;scroll-snap-align:start;display:flex}
+.freq .cell{width:100%}
+.freq .cell .nm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;min-height:2.5em}
+.freq .cell.in .ltile,.freq .cell.in .tile{animation:freqIn .45s .3s cubic-bezier(.2,.8,.2,1) both}
+@keyframes freqIn{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
 .cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-2)}
 .cats .is-catcard--tile{width:auto}
 .tabs{display:flex;gap:var(--space-2)}
@@ -60,9 +66,6 @@ button.is-search__box{background:var(--surface-default)}
 .box{border:1px solid var(--border-default);border-radius:var(--radius-xl);padding:2px var(--space-2)}
 .box .is-row:last-child{box-shadow:none}
 .is-row,.is-catcard--row{max-width:none}
-.is-row__star{width:40px;height:40px;border:0;background:none;align-items:center;justify-content:center;border-radius:var(--radius-pill)}
-.is-row__star:hover{background:var(--surface-hover)}
-.is-row__star.on{color:var(--action-primary)}
 /* gri başlık */
 .ghead{background:var(--surface-subtle);padding:18px 10px 40px;display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
 .ghead h1{margin:0;font:var(--type-title-lg-weight) 20px/1.3 var(--font-family);letter-spacing:.2px}
@@ -99,10 +102,7 @@ button.is-search__box{background:var(--surface-default)}
 .bsheet.show{transform:none}
 .bsheet p{margin:0;color:var(--text-secondary);font:var(--type-body-md-weight) 15px/1.5 var(--font-family)}
 .grab{align-self:center;width:42px;height:5px;border-radius:3px;background:var(--border-strong)}
-.minus{position:absolute;top:-4px;right:8px;width:22px;height:22px;border-radius:11px;background:var(--surface-inverse);color:var(--text-inverse);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;line-height:1}
-.jig .cell .tile{animation:jig .28s ease-in-out infinite alternate}
-@keyframes jig{from{transform:rotate(-2deg)}to{transform:rotate(2deg)}}
-@media (prefers-reduced-motion: reduce){.screen,.bsheet,.toast{transition:none}.jig .cell .tile{animation:none}}
+@media (prefers-reduced-motion: reduce){.screen,.bsheet,.toast{transition:none}.freq .cell.in .ltile,.freq .cell.in .tile{animation:none}}
 /* Profil: tema anahtarı dışında her şey etkileşimsiz */
 .prof-id{display:flex;align-items:center;gap:var(--space-4);padding:var(--space-2) 0 var(--space-5)}
 .prof-av{width:56px;height:56px;flex-shrink:0;display:flex;align-items:center;justify-content:center;border-radius:var(--radius-pill);background:var(--action-primary-subtle);color:var(--action-primary);font:700 22px/1 var(--font-family)}
@@ -119,7 +119,7 @@ button.is-search__box{background:var(--surface-default)}
 <ol>
 <li>Ana sayfada bir <b>kategori</b> kartına dokun.</li>
 <li>Üstteki çiplerle kategoriler arasında geç.</li>
-<li>Yıldıza dokunup uygulamayı <b>Favorilerim</b>'a ekle.</li>
+<li>Bir uygulamayı birkaç kez aç, ana sayfaya dön: <b>Sık kullandıklarım</b>'da öne geçer.</li>
 <li><b>Tüm Uygulamalar</b> özetini aç.</li>
 <li>Arama'da "vapur", "fatura" ya da "yurt" yaz.</li>
 <li><b>Yardım</b> bölümünden Canlı Destek'i aç.</li>
@@ -285,8 +285,20 @@ const app=n=>APPS.find(a=>a.name===n);
 const esc=s=>s.replace(/\\/g,"\\\\").replace(/'/g,"\\'");
 const html=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]);
 
-const MAXFAV=3;
-let state={favs:["Nasıl Giderim","İstanbulkart","Eczaneler"],edit:false,full:false,ktab:"Etkinlikler",stack:[]};
+/* Sık kullandıklarım: her uygulama açılışı sayılır. Sıra: açılış sayısı, eşitlikte en son açılan önde.
+   İlk 8 gösterilir; 9. uygulama en az kullanılanı geçince onun yerine girer. Sıra yalnızca Ana Sayfa yeniden görününce güncellenir. */
+const MAXFREQ=8;
+const SEED=[["Nasıl Giderim",12],["İstanbulkart",9],["Eczaneler",6],["İSKİ",5],["Metro İstanbul",4],["Şehir Hatları",3],["İGDAŞ",2],["Otobüsüm Nerede",1]];
+let clock=0;
+const usage=Object.fromEntries(SEED.reverse().map(([n,c])=>[n,{n:c,t:++clock}]));
+let state={freq:[],fresh:[],ktab:"Etkinlikler",stack:[]};
+function rankFreq(){
+  const next=Object.entries(usage).sort((a,b)=>b[1].n-a[1].n||b[1].t-a[1].t).slice(0,MAXFREQ).map(e=>e[0]);
+  state.fresh=state.freq.length?next.filter(n=>!state.freq.includes(n)):[];
+  state.freq=next;
+}
+function countUse(name){if(!app(name))return;const u=usage[name]||(usage[name]={n:0,t:0});u.n++;u.t=++clock}
+rankFreq();
 
 /* ---------- ekran yığını ---------- */
 const phone=document.getElementById("phone");
@@ -303,13 +315,16 @@ function back(){
   const top=state.stack.pop(),prev=state.stack[state.stack.length-1];
   top.el.classList.add("off-right");prev.el.classList.remove("off-left");
   setTimeout(()=>top.el.remove(),340);
-  if(prev.id==="home")refreshHome();
+  if(prev.id==="home"){rankFreq();refreshHome()}
 }
 
 /* ---------- geri bildirim ---------- */
 let tt;function toast(m){const t=document.getElementById("toast");t.textContent=m;t.classList.add("show");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("show"),1900)}
 function press(el){el.classList.add("pressed");setTimeout(()=>el.classList.remove("pressed"),160)}
-function openApp(el,name){press(el);if(navigator.vibrate)navigator.vibrate(8);toast(`${name} açılıyor…`)}
+let homeTimer;
+function openApp(el,name){press(el);if(navigator.vibrate)navigator.vibrate(8);toast(`${name} açılıyor…`);countUse(name);
+  /* Ana Sayfa'dan açılan uygulamadan dönüşü canlandırır: sıra toast kapanınca güncellenir, parmağın altında kaymaz */
+  if(state.stack.length===1){clearTimeout(homeTimer);homeTimer=setTimeout(()=>{if(state.stack.length===1){rankFreq();refreshHome()}},1900)}}
 
 /* ---------- alt menü (Senin UI · Bottom nav) ---------- */
 function nav(){
@@ -330,17 +345,15 @@ function row(c,g,title,sub,onclick,trailing,divider=true){
   return `<button type="button" class="is-row${divider?" is-row--divider":""}" onclick="${onclick}">${LOGO[title]?ltile(title,48):`<span class="is-row__tile" style="width:48px;height:48px;background:${bg(c)};color:${fg(c)}">${ic(g,22)}</span>`}<span class="is-row__text"><span class="is-row__title">${html(title)}</span><span class="is-row__sub">${sub}</span></span>${trailing??`<span class="is-row__chev">${ic("chr",20)}</span>`}</button>`;
 }
 function homeHTML(){
-  const favs=state.favs.map(n=>{const a=app(n);return `<button type="button" class="cell" onclick="${state.edit?`removeFav('${esc(n)}')`:`openApp(this,'${esc(n)}')`}">${atile(a)}${html(a.name)}${state.edit?'<span class="minus" aria-label="Çıkar">−</span>':'<span class="favdot" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg></span>'}</button>`}).join("");
-  const slots=`<button type="button" class="cell" onclick="${state.favs.length>=MAXFAV?"showFull()":"openAll()"}"><span class="tile addslot" style="width:56px;height:56px">${ic("plus",24)}</span>Favori ekle</button>`;
+  const freq=state.freq.map((n,i)=>{const a=app(n);return `<li><button type="button" class="cell${state.fresh.includes(n)?" in":""}" aria-label="${html(a.name)}, ${i+1}. sırada" onclick="openApp(this,'${esc(n)}')">${atile(a)}<span class="nm" aria-hidden="true">${html(a.name)}</span></button></li>`}).join("");
   const cats=ORDER.map(c=>{const C=CATS[c];return `<button type="button" class="is-catcard is-catcard--tile" style="--cc-fg:${fg(c)};--cc-bg:${bg(c)}" onclick="openCat('${c}')">${cati(c,48)}<span class="is-catcard__name">${C.short}</span></button>`}).join("");
   const tabs=Object.keys(KESFET).map(k=>`<button type="button" class="is-chip is-chip--sm ${state.ktab===k?"is-selected":""}" aria-pressed="${state.ktab===k}" onclick="setTab('${k}')">${k}</button>`).join("");
   const cards=KESFET[state.ktab].map(k=>`<button type="button" class="kcard" onclick="${k.goCat?`openCat('${k.goCat}')`:`openApp(this,'${esc(k.app)}')`}">${k.img?`<div class="art art--poster"${k.bg?` style="background:${k.bg}"`:""}><img src="${k.img}" alt="" style="object-position:${k.pos}${k.fit?`;object-fit:${k.fit}`:""}"></div>`:`<div class="art" style="background:${bg(k.cat)};color:${fg(k.cat)}">${k.goCat?cati(k.goCat,68):k.app&&LOGO[k.app]?ltile(k.app,68):ic(k.g,52,1.5)}</div>`}<div class="tx"><b>${html(k.t)}</b><span>${html(k.s)}</span></div></button>`).join("");
   return `<div class="scroll">
   <header class="mhead"><div class="hello">Merhaba Efe</div><div class="is-search is-search--on-brand"><button type="button" class="is-search__box" onclick="openSearch()">${ic("search",22)}<span class="fake-input">İstanbul Senin'de ara</span></button></div></header>
   <main class="sheet">
-    <div class="st"><h2>Favorilerim</h2><button type="button" class="is-button is-button--tertiary is-button--sm" onclick="toggleEdit()">${state.edit?"Bitti":"Düzenle"}</button></div>
-    ${state.pending||state.full?`<div class="is-alert is-alert--warning" id="roomAlert" tabindex="-1" role="status" style="margin:0 0 12px"><div class="is-alert__body"><p class="is-alert__title">Favorilerin dolu</p><p class="is-alert__msg">En fazla ${MAXFAV} favori ekleyebilirsin. ${state.pending?`${html(state.pending)} için yer aç: çıkarmak istediğin favoriye dokun.`:"Yer açmak için birini çıkar."}</p></div></div>`:""}
-    <div class="grid4 ${state.edit?"jig":""}">${favs}${slots}</div>
+    <div class="st"><h2 id="freqTitle">Sık kullandıklarım</h2></div>
+    <ul class="freq" aria-labelledby="freqTitle">${freq}</ul>
     <div class="st"><h2>Kategoriler</h2><button type="button" class="is-button is-button--tertiary is-button--sm" onclick="openAll()">Tüm Uygulamalar ${ic("chr",16,2)}</button></div>
     <div class="cats">${cats}</div>
     <div class="st"><h2>Keşfet</h2></div>
@@ -353,19 +366,13 @@ function homeHTML(){
     </div>
   </main></div>${nav()}`;
 }
-function refreshHome(){const h=state.stack[0];const y=h.el.querySelector(".scroll")?.scrollTop||0;h.el.innerHTML=homeHTML();h.el.querySelector(".scroll").scrollTop=y}
+function refreshHome(){const h=state.stack[0];const y=h.el.querySelector(".scroll")?.scrollTop||0;h.el.innerHTML=homeHTML();h.el.querySelector(".scroll").scrollTop=y;state.fresh=[]}
 function setTab(k){state.ktab=k;refreshHome()}
-function toggleEdit(){state.edit=!state.edit;if(state.edit&&navigator.vibrate)navigator.vibrate([12,40,12]);if(!state.edit){state.pending=null;state.full=false}refreshHome()}
-function showFull(){state.full=true;state.edit=true;refreshHome();setTimeout(()=>state.stack[0].el.querySelector("#roomAlert")?.focus(),60)}
-function askRoom(n){state.pending=n;state.edit=true;goHome();refreshHome();setTimeout(()=>state.stack[0].el.querySelector("#roomAlert")?.focus(),360)}
-function removeFav(n){state.favs=state.favs.filter(x=>x!==n);const p=state.pending;if(state.full){state.full=false;state.edit=false}
-  if(p&&!state.favs.includes(p)){state.favs.push(p);state.pending=null;state.edit=false;refreshHome();toast(`${n} çıktı, ${p} eklendi.`);return}
-  refreshHome();toast(`Favorilerinden çıkardın: ${n}`)}
 
 /* ---------- Tüm Uygulamalar ---------- */
 const headsetBtn=()=>`<button type="button" class="ib" aria-label="Canlı Destek" onclick="openHelp()">${ic("headset",24)}</button>`;
 function allHTML(){
-  const rows=[...APPS].sort((a,b)=>a.name.localeCompare(b.name,"tr")).map(a=>appRow(a,starBtn(a.name))).join("");
+  const rows=[...APPS].sort((a,b)=>a.name.localeCompare(b.name,"tr")).map(a=>appRow(a)).join("");
   return `<header class="ghead"><button type="button" class="ib" aria-label="Geri" onclick="back()">${ic("chl",26)}</button><h1>Tüm Uygulamalar</h1>${headsetBtn()}</header>
   <div class="wsheet"><div class="scroll" style="padding:20px 20px 24px">
     <div class="is-search is-search--on-surface"><button type="button" class="is-search__box" style="background:var(--surface-subtle)" onclick="openSearch()">${ic("search",22)}<span class="fake-input">${APPS.length} uygulamada ara</span></button></div>
@@ -373,33 +380,22 @@ function allHTML(){
     <div class="helpcard"><div class="is-alert is-alert--info" role="status"><span class="is-alert__icon">${ic("headset",22,2)}</span><div class="is-alert__body"><p class="is-alert__title">Aradığını bulamadın mı?</p><p class="is-alert__msg">Temsilcimiz aradığını bulmana yardım eder.</p><div class="is-alert__actions"><button type="button" class="is-button is-button--secondary is-button--sm" onclick="openHelp()">Canlı Destek'e yaz</button></div></div></div></div>
   </div></div>`;
 }
-function openAll(){state.edit=false;push(allHTML(),"all")}
+function openAll(){push(allHTML(),"all")}
 
 /* ---------- kategori ---------- */
-function starBtn(n){const on=state.favs.includes(n);return `<button type="button" class="is-row__star${on?" on":""}" aria-pressed="${on}" aria-label="${on?"Favorilerinden çıkar":"Favorilerine ekle"}" onclick="event.stopPropagation();toggleFav('${esc(n)}')"><svg width="22" height="22" viewBox="0 0 24 24" fill="${on?"currentColor":"none"}" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg></button>`}
-function appRow(a,trailing){return `<div class="is-row is-row--divider" role="button" tabindex="0" style="cursor:pointer" onclick="openApp(this,'${esc(a.name)}')">${LOGO[a.name]?ltile(a.name,52):`<span class="is-row__tile" style="width:52px;height:52px;background:${bg(a.cat)};color:${fg(a.cat)}">${ic(a.g,24)}</span>`}<span class="is-row__text"><span class="is-row__title">${html(a.name)}</span><span class="is-row__sub">${html(a.d)}</span></span>${trailing}</div>`}
+function appRow(a,trailing=`<span class="is-row__chev">${ic("chr",20)}</span>`){return `<div class="is-row is-row--divider" role="button" tabindex="0" style="cursor:pointer" onclick="openApp(this,'${esc(a.name)}')">${LOGO[a.name]?ltile(a.name,52):`<span class="is-row__tile" style="width:52px;height:52px;background:${bg(a.cat)};color:${fg(a.cat)}">${ic(a.g,24)}</span>`}<span class="is-row__text"><span class="is-row__title">${html(a.name)}</span><span class="is-row__sub">${html(a.d)}</span></span>${trailing}</div>`}
 function catHTML(c){
   const C=CATS[c];
   const chips=ORDER.map(k=>`<button type="button" class="is-chip ${k===c?"is-selected":""}" aria-pressed="${k===c}" onclick="switchCat('${k}')">${k===c?"":`<span class="is-chip__dot" style="background:${fg(k)}"></span>`}${CATS[k].short}${k===c?`<span class="is-chip__count">${byCat(k).length}</span>`:""}</button>`).join("");
-  const list=byCat(c).sort((a,b)=>a.name.localeCompare(b.name,"tr")).map(a=>appRow(a,starBtn(a.name))).join("");
+  const list=byCat(c).sort((a,b)=>a.name.localeCompare(b.name,"tr")).map(a=>appRow(a)).join("");
   return `<header class="ghead"><button type="button" class="ib" aria-label="Geri" onclick="back()">${ic("chl",26)}</button><h1>${C.name}</h1>${headsetBtn()}</header>
   <div class="wsheet"><div class="chips" id="chips">${chips}</div>
   <div class="hint">${C.hint}</div>
   <div class="scroll" style="padding:4px 20px 24px">${list}</div></div>`;
 }
-function openCat(c){state.edit=false;push(catHTML(c),"cat:"+c);scrollChip()}
+function openCat(c){push(catHTML(c),"cat:"+c);scrollChip()}
 function switchCat(c){const top=state.stack[state.stack.length-1];top.id="cat:"+c;const x=top.el.querySelector("#chips")?.scrollLeft||0;top.el.innerHTML=catHTML(c);top.el.querySelector("#chips").scrollLeft=x;scrollChip()}
 function scrollChip(){setTimeout(()=>{const top=state.stack[state.stack.length-1];const on=top.el.querySelector(".is-chip.is-selected");if(on)on.scrollIntoView({inline:"center",block:"nearest",behavior:"smooth"})},60)}
-function toggleFav(n){
-  if(state.favs.includes(n)){state.favs=state.favs.filter(x=>x!==n);toast(`Favorilerinden çıkardın: ${n}`)}
-  else if(state.favs.length>=MAXFAV){askRoom(n);return}
-  else{state.favs.push(n);toast(`Favorilerine ekledin: ${n}`)}
-  const top=state.stack[state.stack.length-1];
-  if(top.id==="all"){const y=top.el.querySelector(".scroll").scrollTop;top.el.innerHTML=allHTML();top.el.querySelector(".scroll").scrollTop=y}
-  if(top.id.startsWith("cat:")){const x=top.el.querySelector("#chips").scrollLeft;const y=top.el.querySelector(".scroll").scrollTop;top.el.innerHTML=catHTML(top.id.slice(4));top.el.querySelector("#chips").scrollLeft=x;top.el.querySelector(".scroll").scrollTop=y}
-  if(top.id==="search")runSearch(top.el.querySelector("input").value);
-}
-
 /* ---------- arama ---------- */
 const norm=s=>s.toLocaleLowerCase("tr").normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/ı/g,"i");
 function searchHTML(){return `<div class="sbar"><div class="is-search is-search--on-brand"><label class="is-search__box">${ic("search",22)}<span class="is-sr">Ara</span><input id="q" class="is-search__input" type="search" placeholder="Hizmet ya da kelime ara" oninput="runSearch(this.value)" autocomplete="off"></label></div><button type="button" class="is-button is-button--tertiary is-button--sm" onclick="back()">Vazgeç</button></div><div class="scroll"><div class="sres" id="sres"></div></div>`}
@@ -414,7 +410,7 @@ function runSearch(q){
   
   box.innerHTML=
    `<div class="st"><h2>Uygulamalar <span style="color:var(--text-secondary);font-size:16px">· ${scored.length}</span></h2></div>`+
-   scored.map((x,i)=>{const a=x.a;return appRow({...a,d:a.d},starBtn(a.name)).replace(`<span class="is-row__sub">${html(a.d)}</span>`,`<span class="is-row__sub"><span style="color:${fg(a.cat)};font-weight:700">${CATS[a.cat].short}</span> · ${html(a.d)}</span>`)}).join("")+
+   scored.map((x,i)=>{const a=x.a;return appRow(a).replace(`<span class="is-row__sub">${html(a.d)}</span>`,`<span class="is-row__sub"><span style="color:${fg(a.cat)};font-weight:700">${CATS[a.cat].short}</span> · ${html(a.d)}</span>`)}).join("")+
    (help?`<div class="st"><h2>Yardım</h2></div>${row("yardim","headset","Canlı Destek","Sorununu temsilcimize yaz","openHelp()",undefined,false)}`:"");
 }
 function fillQ(w){const i=state.stack[state.stack.length-1].el.querySelector("input");i.value=w;runSearch(w)}

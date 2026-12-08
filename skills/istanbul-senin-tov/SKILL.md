@@ -96,12 +96,12 @@ Kalıp: **Neden boş + İlk adım.** İlk adımı çağıran cümle ünlemle bit
 
 ✗ Kayıt bulunamadı.  ✓ Henüz bir başvurun yok. Destekleri incele, sana uygun olana başvur!
 ✗ Sonuç yok  ✓ "ispark borcu" için sonuç bulamadık. "otopark" yazarak ara.
-✗ Sık kullandığın hizmetleri favorilerine ekle, hepsine buradan tek dokunuşla ulaş!  ✓ Sık kullandığın hizmetleri favorilerine ekle!
+✗ Kartlarını buraya ekle, bakiyeni ve hareketlerini tek yerden takip et!  ✓ İstanbulkart'ını ekle, bakiyeni buradan gör!
 
-Örnek (favori yok):
-- Başlık: Henüz favorin yok
-- Açıklama: Sık kullandığın hizmetleri favorilerine ekle!
-- Buton: Hizmetleri keşfet
+Örnek (kart yok):
+- Başlık: Henüz kartın yok
+- Açıklama: İstanbulkart'ını ekle, bakiyeni buradan gör!
+- Buton: Kart ekle
 
 ### Onay ve başarı mesajı
 Kalıp: **Ne oldu + Sırada ne var.** Bilgi veren cümlede ünlem kullanma.
