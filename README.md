@@ -12,6 +12,7 @@
 | `sunum/demo-day-sunumu.html` | **Insider One Design Camp Demo Day sunumu (31 Ekim 2026).** 27 slayt (22. slayt jüri geri bildiriminden sonra, 8 Aralık'ta eklendi), görseller ve video gömülü; `E` tuşu düzenleme modunu açar |
 | `sunum/demo-day-presentation-en.html` | Aynı sunumun İngilizcesi: slayt metinleri ve konuşmacı notları çevrildi; ekran görüntüleri ve video Türkçe arayüzü gösterir |
 | `sunum/yeni-ozellikler-reels.mp4` | Yeni özellikler videosu: 1080×1920, 19,9 sn. Prototipten kaydedildi; sentez müzik. 8 Aralık sürümü (Sık kullandıklarım) |
+| `sunum/new-features-reels-en.mp4` | Yeni özellikler videosunun İngilizcesi (aynı müzik ve kurgu, yazılar İngilizce; uygulama ekranları Türkçe). İngilizce sunuma gömülü |
 | `sunum/yeni-ozellikler-reels-demo-day.mp4` | Demo Day'de (31 Ekim) gösterilen favorili sürüm |
 | `logo/` | Outsiders takım logosu: `kit/` (SVG, PNG, web ikonları, kullanım sayfası) ve seçim aşamasındaki üç yön |
 | `prototip/surumler/` | Önceki sürümler: `v00-ilk-hal` (mevcut uygulama, 23 Eylül 2026 ekran görüntülerinden birebir), `v0-eylul` (ilk prototip), `v1-senin-ui` (Senin UI ve ses tonuna göre), `v1-1-tema-qr` (tema butonu, QR düzeltmesi), `v2-24-ekim` (69 uygulama ve logolar; kısayollar ve yıldız ile), `v3-29-ekim` (Demo Day'de sunulan hal: Favorilerim, en fazla 3, kalp) |
