@@ -10,6 +10,7 @@
 | --- | --- |
 | `index.html` | **Güncel prototip (8 Aralık 2026).** 69 uygulama, resmî logolar gömülü, 8 kategori, renkli İstanbul motifli kategori ikonları, Sık kullandıklarım (en çok açılan 8 uygulama, yana kaydırmalı, kendiliğinden sıralanır; yeni kullanıcı "Sık kullanılanlar" ile başlar, masaüstünde fare tekerleğiyle kayar), A–Z listeler, Keşfet'te etkinlik afişleri. Tek dosya, internet olmadan da açılır |
 | `sunum/demo-day-sunumu.html` | **Insider One Design Camp Demo Day sunumu (31 Ekim 2026).** 27 slayt (22. slayt jüri geri bildiriminden sonra, 8 Aralık'ta eklendi), görseller ve video gömülü; `E` tuşu düzenleme modunu açar |
+| `sunum/demo-day-presentation-en.html` | Aynı sunumun İngilizcesi: slayt metinleri ve konuşmacı notları çevrildi; ekran görüntüleri ve video Türkçe arayüzü gösterir |
 | `sunum/yeni-ozellikler-reels.mp4` | Yeni özellikler videosu: 1080×1920, 19,9 sn. Prototipten kaydedildi; sentez müzik. 8 Aralık sürümü (Sık kullandıklarım) |
 | `sunum/yeni-ozellikler-reels-demo-day.mp4` | Demo Day'de (31 Ekim) gösterilen favorili sürüm |
 | `logo/` | Outsiders takım logosu: `kit/` (SVG, PNG, web ikonları, kullanım sayfası) ve seçim aşamasındaki üç yön |
